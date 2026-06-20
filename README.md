@@ -8,7 +8,7 @@
 
 ## 🚀 What I Do
 
-I turn raw data into clear insights and smarter decisions. With over 3 years of experience in data engineering, machine learning, and AI-driven analytics, I build solutions that solve real problems — from predicting health outcomes to classifying traffic signs for autonomous vehicles.
+I turn raw data into clear insights and smarter decisions. With over 3 years of experience in data engineering, machine learning, and AI-driven analytics, I build solutions that solve real problems.
 
 I work across the full data stack:
 - **Data Engineering:** ETL pipelines, SQL Server, cloud platforms (AWS/Azure)
